@@ -1,0 +1,51 @@
+{
+  "validation_queries": 200,
+  "query_sha256": "2c5b7f97d772dad2b5d0237b4d298368d0639f99fea8f31dabeff5abb781dc57",
+  "evaluation_settings_match_baseline": true,
+  "raw_query": {
+    "queries": 200,
+    "NDCG@100": 0.05181108811775552,
+    "Recall@100": 0.165,
+    "MRR@100": 0.02630878463163362,
+    "valid_query_rate": 1.0
+  },
+  "untrained_qwen": {
+    "queries": 200,
+    "NDCG@100": 0.052492113760968254,
+    "Recall@100": 0.165,
+    "MRR@100": 0.026556695934566152,
+    "valid_query_rate": 0.955
+  },
+  "grpo_250": {
+    "queries": 200,
+    "NDCG@100": 0.09370082619561748,
+    "Recall@100": 0.3,
+    "MRR@100": 0.047567995022473115,
+    "valid_query_rate": 0.985
+  },
+  "absolute_change_vs_untrained": {
+    "NDCG@100": 0.04120871243464923,
+    "Recall@100": 0.13499999999999998,
+    "MRR@100": 0.021011299087906964,
+    "valid_query_rate": 0.030000000000000027
+  },
+  "relative_change_percent_vs_untrained": {
+    "NDCG@100": 78.50457808252891,
+    "Recall@100": 81.81818181818181,
+    "MRR@100": 79.11864917110675,
+    "valid_query_rate": 3.141361256544495
+  },
+  "baseline_hit_queries": 33,
+  "trained_hit_queries": 60,
+  "trained_invalid_queries": 3,
+  "trained_errors": {
+    "missing_or_repeated_tags": 3
+  },
+  "paired_recall_outcomes": {
+    "baseline_miss/trained_miss": 134,
+    "baseline_hit/trained_hit": 27,
+    "baseline_miss/trained_hit": 33,
+    "baseline_hit/trained_miss": 6
+  },
+  "note": "Same 200-query validation set and generation/evaluation settings; this is not held-out test-set performance."
+}

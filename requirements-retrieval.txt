@@ -1,0 +1,12 @@
+-r requirements-data.txt
+# Fixed Pyserini version to keep the index format/search environment consistent.
+# This version needs Java 21. Sparse retrieval does not require a CUDA GPU.
+# Use the metadata-corrected wheel from scripts/patch-pyserini-wheel.py.
+pyserini==0.40.0
+faiss-cpu==1.8.0.post1
+# Pyserini imports its optional OpenAI encoder even for offline BM25.
+# Keep the SDK/HTTP client pair compatible with that older import path.
+openai==1.54.4
+httpx==0.27.2
+transformers==4.46.3
+torch==2.4.0

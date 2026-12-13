@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="302" viewBox="0 0 1080 302" role="img" aria-labelledby="title desc">
+  <title id="title">QueryForge · 检索反馈训练闭环</title>
+  <desc id="desc">一条购物需求生成四个查询。示例中的目标商品分别排名第一、第六、第四百和未命中。GRPO 根据同组检索奖励更新 Qwen。</desc>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1">
+      <stop stop-color="#eef2fb"/><stop offset=".52" stop-color="#f9fafc"/><stop offset="1" stop-color="#f1f1f7"/>
+    </linearGradient>
+    <linearGradient id="card" x2=".65" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".84"/>
+    </linearGradient>
+    <linearGradient id="chip" x2=".6" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#edf0f6"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r=".9" fill="#737f9c" opacity=".15"/>
+    </pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M1 1 6 4 1 7" fill="none" stroke="#66778e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      text { font-family: Inter, -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #20242e }
+      .title { font-size: 22px; font-weight: 650 }
+      .heading { font-size: 26px; font-weight: 650; letter-spacing: -.6px }
+      .body { font-size: 18px; fill: #646d7c }
+      .ink { fill: #435f8d; font-weight: 600 }
+      .number { font-variant-numeric: tabular-nums; font-size: 18px }
+      .icon { fill: none; stroke: #343b4b; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round }
+      .connector { fill: none; stroke: #66778e; stroke-width: 1.9; stroke-linecap: round; marker-end: url(#arrow) }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1078" height="300" rx="26" fill="url(#surface)" stroke="#dfe2e9"/>
+  <rect x="1" y="1" width="1078" height="300" rx="26" fill="url(#dots)"/>
+  <g fill="#253451" opacity=".045">
+    <rect x="26" y="32" width="278" height="194" rx="21"/>
+    <rect x="354" y="32" width="372" height="194" rx="21"/>
+    <rect x="776" y="32" width="278" height="194" rx="21"/>
+  </g>
+  <g fill="url(#card)" stroke="#dfe3ea" stroke-width="1.2">
+    <rect x="26" y="27" width="278" height="194" rx="21"/>
+    <rect x="354" y="27" width="372" height="194" rx="21"/>
+    <rect x="776" y="27" width="278" height="194" rx="21"/>
+  </g>
+  <g fill="url(#chip)" stroke="#d7dce5">
+    <rect x="49" y="49" width="40" height="40" rx="13"/>
+    <rect x="377" y="49" width="40" height="40" rx="13"/>
+    <rect x="799" y="49" width="40" height="40" rx="13"/>
+  </g>
+  <g class="icon">
+    <path d="m58 69 11-6 11 6-11 6zM58 74l11 6 11-6M58 64l11-6 11 6"/>
+    <circle cx="395" cy="67" r="8.3"/><path d="m401 73 6 6"/>
+    <path d="M809 77V61m0 16h20m-17-6 5-6 5 3 6-7m-6 0h6v6"/>
+  </g>
+  <text x="103" y="77" class="title">生成候选查询</text>
+  <text x="49" y="134" class="heading">Qwen2.5-3B</text>
+  <text x="49" y="176" class="body">1 条需求 · 4 个改写</text>
+  <path d="M313 124H344" class="connector"/>
+  <path d="M735 124H766" class="connector"/>
+  <text x="431" y="77" class="title">BM25 排名</text>
+  <text x="701" y="76" class="body" text-anchor="end">训练奖励</text>
+  <g fill="#edf0f6">
+    <rect x="462" y="109" width="146" height="9" rx="4.5"/>
+    <rect x="462" y="136" width="146" height="9" rx="4.5"/>
+    <rect x="462" y="163" width="146" height="9" rx="4.5"/>
+    <rect x="462" y="190" width="146" height="9" rx="4.5"/>
+  </g>
+  <g fill="#aec9f1">
+    <rect x="462" y="109" width="146" height="9" rx="4.5"/>
+    <rect x="462" y="136" width="60.5" height="9" rx="4.5"/>
+    <rect x="462" y="163" width="28.7" height="9" rx="4.5" fill="#6f99d7"/>
+  </g>
+  <g class="number">
+    <text x="379" y="120">#1</text><text x="379" y="147">#6</text>
+    <text x="379" y="174" class="ink">#400</text><text x="379" y="201" class="body">未命中</text>
+    <g text-anchor="end">
+      <text x="701" y="120">1.100</text><text x="701" y="147">0.456</text>
+      <text x="701" y="174" class="ink">0.216</text><text x="701" y="201" class="body">0.000</text>
+    </g>
+  </g>
+  <text x="853" y="77" class="title">更新改写策略</text>
+  <text x="799" y="134" class="heading">GRPO</text>
+  <text x="799" y="176" class="body">组内相对优势 · KL 约束</text>
+  <path d="M915 222V246Q915 260 901 260H628M452 260H179Q165 260 165 246V225" class="connector"/>
+  <text x="540" y="267" text-anchor="middle" class="body ink">下一轮候选生成</text>
+</svg>

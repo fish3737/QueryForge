@@ -1,0 +1,28 @@
+{
+  "completed_training_steps": 250,
+  "validation_queries": 200,
+  "query_sha256": "2c5b7f97d772dad2b5d0237b4d298368d0639f99fea8f31dabeff5abb781dc57",
+  "source_sha256": {
+    "run.py": "b60afdb0471b5addfd5dc249a97c7ad760ed860082ee7251e6bef55c5b9f1d73",
+    "rec_r1/generate.py": "1928ae361147fafe4ad2dc060f7b1ee615663f9db288c2a45a76ed28039e0a5c",
+    "rec_r1/evaluate.py": "dcc9e525d02fe54d11cda7054f6bc1f2f94e9f56a8e57c4622089e831a0fbfbd",
+    "rec_r1/prompting.py": "2ad640eafcf4e433e0e497e82d52ef364c51c2e7f8d888c6a3452bc81e2e09bc",
+    "rec_r1/retrieval.py": "87a6e4be0482b6014b72d3bcdfd5fdb1cb3c8addff7a1d34e9ddbbcb47e58afe",
+    "rec_r1/metrics.py": "a364db002c8d62dc5ebd53a3cbd1d2c6e8c18dc7af5e0429c51199d20c4f2ff3"
+  },
+  "package_versions": {
+    "torch": "2.4.0+cu121",
+    "transformers": "4.46.3",
+    "pyserini": "0.40.0+recr1.1"
+  },
+  "generation_backend": "transformers / sdpa",
+  "gpu_count": 1,
+  "batch_size": 2,
+  "max_new_tokens": 512,
+  "max_prompt_tokens": 1024,
+  "decoding": "greedy",
+  "seed": 42,
+  "k": 100,
+  "invalid_and_missing_predictions_count_as_zero": true,
+  "ranks_sha256": "eb17e2086d659fa537b87e3f4dc101eb0f8a01a9c3a23dd75704c8a5f53ef091"
+}
